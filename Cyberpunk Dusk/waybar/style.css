@@ -1,0 +1,154 @@
+
+* {
+    font-family: "JetBrainsMono Nerd Font", monospace;
+    font-weight: 600;
+    font-size: 12px;
+    color: #C7CFD8;
+}
+
+window#waybar {
+    background: linear-gradient(
+        to bottom,
+        rgba(20, 29, 43, 0.88),
+        rgba(8, 12, 20, 0.82),
+        rgba(8, 12, 20, 0.76)
+    );
+
+    border-radius: 14px;
+    margin: 4px 6px 0 6px;
+    padding: 4px 10px;
+
+    border: 1px solid rgba(67, 144, 142, 0.22);
+
+    box-shadow:
+        inset 0 1px 0 rgba(121, 175, 174, 0.12),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.65),
+        0 10px 24px rgba(0, 0, 0, 0.55);
+}
+
+window > box {
+    background: transparent;
+    margin: 0;
+    padding: 0;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+    padding: 0;
+    margin: 0;
+}
+
+/* Modules */
+
+#custom-launcher,
+#workspaces,
+#clock,
+#tray,
+#wireplumber,
+#cpu,
+#memory,
+#mpris,
+#custom-power {
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 2px 8px;
+    margin: 0;
+    box-shadow: none;
+}
+
+/* Workspaces */
+
+#workspaces button {
+    padding: 3px 6px;
+    margin: 1 1px;
+    border-radius: 6px;
+    background: transparent;
+    color: #6C7688;
+    transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+    background: rgba(31, 67, 103, 0.65);
+    color: #C7CFD8;
+    box-shadow: inset 0 0 0 0.5px rgba(67, 144, 142, 0.3);
+}
+
+#workspaces button.urgent {
+    background: rgba(174, 130, 107, 0.3);
+    color: #C7CFD8;
+}
+
+#workspaces button:hover {
+    background: rgba(121, 175, 174, 0.14);
+    color: #79AFAE;
+}
+
+/* Launcher */
+
+#custom-launcher {
+    font-size: 17px;
+    color: #79AFAE;
+}
+
+/* CPU and RAM */
+
+#cpu,
+#memory {
+    color: #79AFAE;
+    font-size: 13px;
+}
+
+#cpu.warning,
+#memory.warning {
+    color: #B5966B;
+}
+
+#cpu.critical,
+#memory.critical {
+    color: #AE826B;
+}
+
+/* Music */
+
+#mpris {
+    color: #C7CFD8;
+}
+
+/* Audio */
+
+#wireplumber {
+    color: #79AFAE;
+}
+
+#wireplumber.muted {
+    color: #6C7688;
+}
+
+/* Clock */
+
+#clock {
+    color: #C7CFD8;
+}
+
+/* Power */
+
+#custom-power {
+    color: #43908E;
+    font-size: 16px;
+}
+
+/* Tooltip */
+
+tooltip {
+    background: rgba(8, 12, 20, 0.97);
+    border-radius: 8px;
+    border: 1px solid rgba(67, 144, 142, 0.35);
+    padding: 8px 12px;
+}
+
+tooltip label {
+    color: #C7CFD8;
+}

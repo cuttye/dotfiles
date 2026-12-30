@@ -1,0 +1,95 @@
+{
+  "layer": "top",
+  "position": "top",
+  "spacing": 8,
+  "margin-top": 6,
+  "margin-left": 5,
+  "margin-right": 5,
+
+  "modules-left": ["custom/launcher", "hyprland/workspaces","mpris"],
+
+  "modules-center": ["hyprland/window"],
+
+  "modules-right": [
+    "tray",
+    "cpu",
+    "memory",
+    "wireplumber",
+    "clock",
+    "custom/power"
+  ],
+
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "on-click": "activate",
+    "sort-by-number": true
+  },
+
+  "custom/launcher": {
+    "format": " 󰣇 ",
+    "tooltip": false,
+    "on-click": "fuzzel"
+  },
+
+  "mpris": {
+    "player": "spotify",
+    "format": "{player_icon} {artist} - {title}",
+    "format-paused": "{player_icon} {artist} - {title}",
+    "player-icons": {
+      "spotify": "",
+      "default": ""
+    },
+    "max-length": 35,
+    "tooltip": true
+  },
+
+  "custom/power": {
+    "format": "  ",
+    "tooltip": false,
+    "on-click": "hyprctl dispatch 'hl.dsp.exit()'"
+  },
+
+  "tray": {
+    "icon-size": 18,
+    "spacing": 8
+  },
+
+  "cpu": {
+    "interval": 2,
+    "format": "󰻠 {usage}%",
+    "tooltip": true,
+    "on-click": "flatpak run io.missioncenter.MissionCenter"
+  },
+
+  "memory": {
+    "interval": 2,
+    "format": "󰑭 {used:0.1f}GiB",
+    "tooltip": true,
+    "on-click": "flatpak run io.missioncenter.MissionCenter"   
+  },
+
+  "wireplumber": {
+    "scroll-step": 5,
+    "format": "{icon} {volume}%",
+    "format-muted": "󰝟 muted",
+    "on-click": "pavucontrol",
+    "format-icons": {
+      "default": ["󰕿", "󰖀", "󰕾"],
+      "headphones": "󰋋",
+      "headset": "󰋎"
+    }
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "format-alt": "{:%A, %B %d, %Y}",
+    "tooltip-format": "<tt><small>{calendar}</small></tt>",
+    "calendar": {
+      "mode": "year",
+      "mode-mon-col": 3,
+      "weeks-pos": "right",
+      "on-scroll": 1,
+      "on-click-right": "mode"
+    }
+  }
+}

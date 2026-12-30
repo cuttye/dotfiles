@@ -1,0 +1,35 @@
+font-family = JetBrainsMono Nerd Font
+
+cursor-style = block
+cursor-style-blink = true
+
+background =#080C14
+foreground =#C7CFD8
+selection-background =#264f78
+selection-foreground =#C7CFD8
+cursor-color =#C7CFD8
+cursor-text =#080C14
+palette = 0=#080C14
+palette = 1=#AE826B
+palette = 2=#79AFAE
+palette = 3=#B5966B
+palette = 4=#74A1B0
+palette = 5=#9A8CC2
+palette = 6=#2A766E
+palette = 7=#C7CFD8
+palette = 8=#6C7688
+palette = 9=#B4986F
+palette = 10=#7FB8B7
+palette = 11=#B5966B
+palette = 12=#7898BE
+palette = 13=#A39AD1
+palette = 14=#43908E
+palette = 15=#C7CFD8
+
+window-decoration = none
+window-width = 100
+window-height = 30
+window-padding-x = 7
+window-padding-y = 7
+background-opacity = 0.9
+background-blur = 50
