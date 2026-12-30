@@ -30,7 +30,7 @@
             "type": "packages",
             "key": "󰏖 Packages ",
             "keyColor": "yellow",
-            "format": "{pacman}"
+            "format": "{all}"
         },
         {
             "type": "shell",
